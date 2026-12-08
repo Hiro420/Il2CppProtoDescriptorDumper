@@ -8,11 +8,11 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Iced" Version="1.21.0" />
+    <PackageReference Include="Iced" Version="1.22.0" />
     <PackageReference Include="Mono.Cecil" Version="0.11.6" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
-    <PackageReference Include="protobuf-net" Version="3.2.56" />
-    <PackageReference Include="ProtoDescDump.Core" Version="0.2.0" />
+    <PackageReference Include="protobuf-net" Version="3.4.51" />
+    <PackageReference Include="ProtoDescDump.Core" Version="0.3.0" />
   </ItemGroup>
 
 </Project>
